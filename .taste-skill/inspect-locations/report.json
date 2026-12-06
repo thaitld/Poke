@@ -1,0 +1,2008 @@
+{
+ "url": "http://localhost:4177/locations",
+ "at": "2026-12-06T13:43:49.637Z",
+ "allow": [
+  "glass"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 10,
+    "css": 9,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2615,
+     "screens": 2.9,
+     "words": 435,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 52,
+     "vw": 3.6,
+     "font": "Plus Jakarta Sans",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.14,
+     "top": 195,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "lines": 2,
+     "size": 51.8,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "Bản đồ Địa danh Thế giới Pokémon",
+      "words": 7,
+      "chars": 32,
+      "lines": 2,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": -0.015,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 195,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Canalave City",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.16,
+      "top": 920,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Poke Hub",
+      "words": 2,
+      "chars": 8,
+      "lines": 2,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 2096,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23,
+      35,
+      52
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 21.6,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 62,
+     "max": {
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Plus Jakarta Sans",
+      "text": "Bản đồ Địa danh"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Địa danh trong game",
+      "above": "Canalave City",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13.8,
+      "top": 884
+     }
+    ],
+    "numbered": [
+     {
+      "text": "#001",
+      "size": 13.3,
+      "top": 983
+     },
+     {
+      "text": "#002",
+      "size": 13.3,
+      "top": 1037
+     },
+     {
+      "text": "#003",
+      "size": 13.3,
+      "top": 1091
+     },
+     {
+      "text": "#004",
+      "size": 13.3,
+      "top": 1145
+     },
+     {
+      "text": "#005",
+      "size": 13.3,
+      "top": 1200
+     },
+     {
+      "text": "#006",
+      "size": 13.3,
+      "top": 1254
+     },
+     {
+      "text": "#007",
+      "size": 13.3,
+      "top": 1308
+     },
+     {
+      "text": "#008",
+      "size": 13.3,
+      "top": 1362
+     },
+     {
+      "text": "#009",
+      "size": 13.3,
+      "top": 1417
+     },
+     {
+      "text": "#010",
+      "size": 13.3,
+      "top": 1471
+     },
+     {
+      "text": "#011",
+      "size": 13.3,
+      "top": 1525
+     },
+     {
+      "text": "#012",
+      "size": 13.3,
+      "top": 1579
+     }
+    ],
+    "color": {
+     "bodyBg": "#0d060b",
+     "bodyBgHsl": {
+      "h": 317,
+      "s": 0.37,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#f7fcfa",
+       "top": 0,
+       "hsl": {
+        "h": 156,
+        "s": 0.45,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#f0faf8",
+       "top": 774,
+       "hsl": {
+        "h": 168,
+        "s": 0.5,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0a3834",
+       "top": 2020,
+       "hsl": {
+        "h": 175,
+        "s": 0.7,
+        "l": 0.13
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a3834",
+       "share": 0.35
+      },
+      {
+       "color": "#35605b",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.12
+      },
+      {
+       "color": "#164641",
+       "share": 0.09
+      },
+      {
+       "color": "#0c2422",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#ebf9f6",
+      "hsl": {
+       "h": 167,
+       "s": 0.54,
+       "l": 0.95
+      },
+      "fg": "#0a3834"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 37,
+     "inHero": 10,
+     "radius": 0,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Battle Sim",
+      "Tra cứu",
+      "Mặc định",
+      "Canalave City",
+      "Eterna Forest"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 846
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.74
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": true,
+     "height": 77,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "plus jakarta sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2615,
+    "margins": {
+     "left": 55,
+     "right": 75
+    },
+    "sections": [
+     {
+      "sel": "section.lc-hero",
+      "tag": "section",
+      "top": 77,
+      "height": 665,
+      "words": 92,
+      "media": 1,
+      "middle": 111,
+      "heading": {
+       "text": "Bản đồ Địa danh",
+       "size": 52,
+       "tag": "h1"
+      },
+      "left": 104,
+      "right": 107,
+      "textLeft": 104,
+      "textRight": 107,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.lc-content",
+      "tag": "section",
+      "top": 774,
+      "height": 1246,
+      "words": 163,
+      "media": 0,
+      "middle": 142,
+      "heading": {
+       "text": "Canalave City",
+       "size": 35,
+       "tag": "h2"
+      },
+      "left": 81,
+      "right": 96,
+      "textLeft": 81,
+      "textRight": 96,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sf-footer",
+      "tag": "footer",
+      "top": 2020,
+      "height": 595,
+      "words": 109,
+      "media": 0,
+      "middle": 29,
+      "heading": {
+       "text": "Poke",
+       "size": 35,
+       "tag": "span"
+      },
+      "left": 46,
+      "right": 46,
+      "textLeft": 46,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bản đồ Địa danh Thế giới Pokémon",
+      "size": 52,
+      "top": 195,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 495,
+      "n": 6
+     },
+     {
+      "x": 104,
+      "n": 3
+     },
+     {
+      "x": 81,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 15,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.07,
+    "voidBox": {
+     "x": 0,
+     "y": 780,
+     "w": 1440,
+     "h": 60
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": true,
+    "ground": "#0d060b",
+    "sidebar": null,
+    "topbar": {
+     "h": 77
+    },
+    "canvas": {
+     "left": 55,
+     "right": 75
+    },
+    "hero": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 52,
+     "vw": 3.6,
+     "font": "Plus Jakarta Sans",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.14,
+     "top": 195,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 8,
+     "firstScreen": 4,
+     "ragged": [
+      {
+       "diff": 398,
+       "top": 846
+      }
+     ],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 15,
+     "radii": [
+      [
+       0,
+       15
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#144743 on #062220 (1.6:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 2,
+     "hues": 2,
+     "samples": [
+      {
+       "hue": 175,
+       "size": 56,
+       "radius": "0px"
+      },
+      {
+       "hue": 344,
+       "size": 40,
+       "radius": "50%"
+      }
+     ]
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 1,
+     "kpiMax": 20.4
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23,
+      35,
+      52
+     ]
+    },
+    "title": {
+     "text": "Bản đồ Địa danh\nThế giới Pokémon",
+     "size": 52,
+     "top": 195
+    },
+    "colourShare": 0.102
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 10,
+    "css": 9,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3745,
+     "screens": 3.7,
+     "words": 435,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 30,
+     "vw": 3.9,
+     "font": "Plus Jakarta Sans",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.14,
+     "top": 196,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "lines": 2,
+     "size": 29.8,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "Bản đồ Địa danh Thế giới Pokémon",
+      "words": 7,
+      "chars": 32,
+      "lines": 2,
+      "size": 29.8,
+      "vw": 3.9,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": -0.015,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.84,
+      "top": 196,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Canalave City",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 28.1,
+      "vw": 3.7,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 1831,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Poke Hub",
+      "words": 2,
+      "chars": 8,
+      "lines": 2,
+      "size": 29.8,
+      "vw": 3.9,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 3033,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      28,
+      30
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 19.1,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 68,
+     "max": {
+      "size": 29.8,
+      "vw": 3.9,
+      "font": "Plus Jakarta Sans",
+      "text": "Bản đồ Địa danh"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Địa danh trong game",
+      "above": "Canalave City",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13.8,
+      "top": 1795
+     }
+    ],
+    "numbered": [
+     {
+      "text": "#001",
+      "size": 13.3,
+      "top": 1136
+     },
+     {
+      "text": "#002",
+      "size": 13.3,
+      "top": 1190
+     },
+     {
+      "text": "#003",
+      "size": 13.3,
+      "top": 1244
+     },
+     {
+      "text": "#004",
+      "size": 13.3,
+      "top": 1299
+     },
+     {
+      "text": "#005",
+      "size": 13.3,
+      "top": 1353
+     },
+     {
+      "text": "#006",
+      "size": 13.3,
+      "top": 1407
+     },
+     {
+      "text": "#007",
+      "size": 13.3,
+      "top": 1461
+     },
+     {
+      "text": "#008",
+      "size": 13.3,
+      "top": 1516
+     },
+     {
+      "text": "#009",
+      "size": 13.3,
+      "top": 1570
+     },
+     {
+      "text": "#010",
+      "size": 13.3,
+      "top": 1624
+     },
+     {
+      "text": "#011",
+      "size": 13.3,
+      "top": 1678
+     },
+     {
+      "text": "#012",
+      "size": 13.3,
+      "top": 1733
+     }
+    ],
+    "color": {
+     "bodyBg": "#0d060b",
+     "bodyBgHsl": {
+      "h": 317,
+      "s": 0.37,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#f7fcfa",
+       "top": 0,
+       "hsl": {
+        "h": 156,
+        "s": 0.45,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#f0faf8",
+       "top": 985,
+       "hsl": {
+        "h": 168,
+        "s": 0.5,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#093834",
+       "top": 1027,
+       "hsl": {
+        "h": 175,
+        "s": 0.72,
+        "l": 0.13
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1770,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#0a3834",
+       "top": 2982,
+       "hsl": {
+        "h": 175,
+        "s": 0.7,
+        "l": 0.13
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a3834",
+       "share": 0.35
+      },
+      {
+       "color": "#35605b",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.12
+      },
+      {
+       "color": "#164641",
+       "share": 0.09
+      },
+      {
+       "color": "#0c2422",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#ebf9f6",
+      "hsl": {
+       "h": 167,
+       "s": 0.54,
+       "l": 0.95
+      },
+      "fg": "#0a3834"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 37,
+     "inHero": 10,
+     "radius": 0,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Battle Sim",
+      "Tra cứu",
+      "Mặc định",
+      "Canalave City",
+      "Eterna Forest"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.81
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": true,
+     "height": 124,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "plus jakarta sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3745,
+    "margins": {
+     "left": 35,
+     "right": 55
+    },
+    "sections": [
+     {
+      "sel": "header.lc-header",
+      "tag": "header",
+      "top": 0,
+      "height": 124,
+      "words": 13,
+      "media": 0,
+      "middle": 9,
+      "heading": null,
+      "left": 31,
+      "right": 54,
+      "textLeft": 31,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section.lc-hero",
+      "tag": "section",
+      "top": 124,
+      "height": 828,
+      "words": 92,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bản đồ Địa danh",
+       "size": 30,
+       "tag": "h1"
+      },
+      "left": 56,
+      "right": 60,
+      "textLeft": 56,
+      "textRight": 65,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.lc-content",
+      "tag": "section",
+      "top": 985,
+      "height": 1998,
+      "words": 163,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Canalave City",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 55,
+      "right": 55,
+      "textLeft": 55,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sf-footer",
+      "tag": "footer",
+      "top": 2982,
+      "height": 763,
+      "words": 109,
+      "media": 0,
+      "middle": 441,
+      "heading": {
+       "text": "Poke",
+       "size": 30,
+       "tag": "span"
+      },
+      "left": 31,
+      "right": 0,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bản đồ Địa danh Thế giới Pokémon",
+      "size": 30,
+      "top": 196,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 55,
+      "n": 10
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 15,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": true,
+    "ground": "#0d060b",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 35,
+     "right": -110
+    },
+    "hero": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 30,
+     "vw": 3.9,
+     "font": "Plus Jakarta Sans",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.14,
+     "top": 196,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 8,
+     "firstScreen": 2,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 16,
+     "radii": [
+      [
+       0,
+       16
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#144743 on #062220 (1.6:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 2,
+     "hues": 2,
+     "samples": [
+      {
+       "hue": 175,
+       "size": 56,
+       "radius": "0px"
+      },
+      {
+       "hue": 344,
+       "size": 40,
+       "radius": "50%"
+      }
+     ]
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 1,
+     "kpiMax": 20.4
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      28,
+      30
+     ]
+    },
+    "title": {
+     "text": "Bản đồ Địa danh\nThế giới Pokémon",
+     "size": 30,
+     "top": 196
+    },
+    "colourShare": 0.055
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 10,
+    "css": 9,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4841,
+     "screens": 5.7,
+     "words": 435,
+     "img": 14,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 30,
+     "vw": 7.6,
+     "font": "Plus Jakarta Sans",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.14,
+     "top": 188,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "lines": 2,
+     "size": 29.8,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "Bản đồ Địa danh Thế giới Pokémon",
+      "words": 7,
+      "chars": 32,
+      "lines": 2,
+      "size": 29.8,
+      "vw": 7.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": -0.015,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 188,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "#001",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 23,
+      "vw": 5.9,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 2055,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Canalave City",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 28.1,
+      "vw": 7.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 2090,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Poke Hub",
+      "words": 2,
+      "chars": 8,
+      "lines": 2,
+      "size": 29.8,
+      "vw": 7.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 3644,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      28,
+      30
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 19.1,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 32,
+     "max": {
+      "size": 29.8,
+      "vw": 7.6,
+      "font": "Plus Jakarta Sans",
+      "text": "Bản đồ Địa danh"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Địa danh trong game",
+      "above": "Canalave City",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13.8,
+      "top": 2055
+     }
+    ],
+    "numbered": [
+     {
+      "text": "#001",
+      "size": 13.3,
+      "top": 1397
+     },
+     {
+      "text": "#002",
+      "size": 13.3,
+      "top": 1451
+     },
+     {
+      "text": "#003",
+      "size": 13.3,
+      "top": 1506
+     },
+     {
+      "text": "#004",
+      "size": 13.3,
+      "top": 1560
+     },
+     {
+      "text": "#005",
+      "size": 13.3,
+      "top": 1614
+     },
+     {
+      "text": "#006",
+      "size": 13.3,
+      "top": 1668
+     },
+     {
+      "text": "#007",
+      "size": 13.3,
+      "top": 1723
+     },
+     {
+      "text": "#008",
+      "size": 13.3,
+      "top": 1777
+     },
+     {
+      "text": "#009",
+      "size": 13.3,
+      "top": 1831
+     },
+     {
+      "text": "#010",
+      "size": 13.3,
+      "top": 1885
+     },
+     {
+      "text": "#011",
+      "size": 13.3,
+      "top": 1940
+     },
+     {
+      "text": "#012",
+      "size": 13.3,
+      "top": 1994
+     }
+    ],
+    "color": {
+     "bodyBg": "#0d060b",
+     "bodyBgHsl": {
+      "h": 317,
+      "s": 0.37,
+      "l": 0.04
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#f7fcfa",
+       "top": 0,
+       "hsl": {
+        "h": 156,
+        "s": 0.45,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#0a3834",
+       "top": 814,
+       "hsl": {
+        "h": 175,
+        "s": 0.7,
+        "l": 0.13
+       }
+      },
+      {
+       "color": "#f0faf8",
+       "top": 1222,
+       "hsl": {
+        "h": 168,
+        "s": 0.5,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#093834",
+       "top": 1264,
+       "hsl": {
+        "h": 175,
+        "s": 0.72,
+        "l": 0.13
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 2029,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a3834",
+       "share": 0.35
+      },
+      {
+       "color": "#35605b",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.12
+      },
+      {
+       "color": "#164641",
+       "share": 0.09
+      },
+      {
+       "color": "#0c2422",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#ebf9f6",
+      "hsl": {
+       "h": 167,
+       "s": 0.54,
+       "l": 0.95
+      },
+      "fg": "#0a3834"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 37,
+     "inHero": 10,
+     "radius": 0,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Battle Sim",
+      "Tra cứu",
+      "Mặc định",
+      "Canalave City",
+      "Eterna Forest"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2029
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "bg-image",
+      "ratio": 0.85
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": true,
+     "height": 124,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "plus jakarta sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 4841,
+    "margins": {
+     "left": 29,
+     "right": 43
+    },
+    "sections": [
+     {
+      "sel": "header.lc-header",
+      "tag": "header",
+      "top": 0,
+      "height": 124,
+      "words": 10,
+      "media": 0,
+      "middle": 9,
+      "heading": null,
+      "left": 21,
+      "right": 21,
+      "textLeft": 21,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section.lc-hero",
+      "tag": "section",
+      "top": 124,
+      "height": 1066,
+      "words": 92,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bản đồ Địa danh",
+       "size": 30,
+       "tag": "h1"
+      },
+      "left": 43,
+      "right": 43,
+      "textLeft": 43,
+      "textRight": 48,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.lc-content",
+      "tag": "section",
+      "top": 1222,
+      "height": 2372,
+      "words": 163,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Canalave City",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 45,
+      "right": 45,
+      "textLeft": 45,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sf-footer",
+      "tag": "footer",
+      "top": 3594,
+      "height": 1247,
+      "words": 109,
+      "media": 0,
+      "middle": 817,
+      "heading": {
+       "text": "Poke",
+       "size": 30,
+       "tag": "span"
+      },
+      "left": 29,
+      "right": 0,
+      "textLeft": 29,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bản đồ Địa danh Thế giới Pokémon",
+      "size": 30,
+      "top": 188,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 43,
+      "n": 10
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 15,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "dark": true,
+    "ground": "#0d060b",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 29,
+     "right": -486
+    },
+    "hero": {
+     "text": "Bản đồ Địa danh Thế giới Pokémon",
+     "words": 7,
+     "chars": 32,
+     "lines": 2,
+     "size": 30,
+     "vw": 7.6,
+     "font": "Plus Jakarta Sans",
+     "weight": 700,
+     "tracking": -0.01,
+     "leading": 1.14,
+     "top": 188,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 8,
+     "firstScreen": 1,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 16,
+     "radii": [
+      [
+       0,
+       16
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#144743 on #062220 (1.6:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 2,
+     "hues": 2,
+     "samples": [
+      {
+       "hue": 175,
+       "size": 56,
+       "radius": "0px"
+      },
+      {
+       "hue": 344,
+       "size": 40,
+       "radius": "50%"
+      }
+     ]
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 1,
+     "kpiMax": 20.4
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      28,
+      30
+     ]
+    },
+    "title": {
+     "text": "Bản đồ Địa danh\nThế giới Pokémon",
+     "size": 30,
+     "top": 188
+    },
+    "colourShare": 0.055
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "ragged-row",
+   "width": 1440,
+   "message": "1 pair(s) of cards in one row end at different heights (by 398px).",
+   "fix": "Cards that share a row share a bottom edge: balance them by their content (the same number of rows, a block of similar height beside it), or stack them. In testing, ragged rows were marked down every time."
+  },
+  {
+   "level": "WARN",
+   "id": "app-title-size",
+   "width": 1440,
+   "message": "The h1 is 52px (\"Bản đồ Địa danh\nThế giới Pokémon\").",
+   "fix": "An app screen is not a landing page: the title is 18-32px (20-24px on a phone).",
+   "alsoAt": [
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\My-Web\\Poke\\Pokemon\\.taste-skill\\inspect-locations\\desktop-fold.jpg",
+   "pages": [
+    "D:\\My-Web\\Poke\\Pokemon\\.taste-skill\\inspect-locations\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\My-Web\\Poke\\Pokemon\\.taste-skill\\inspect-locations\\tablet-fold.jpg",
+   "pages": [
+    "D:\\My-Web\\Poke\\Pokemon\\.taste-skill\\inspect-locations\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\My-Web\\Poke\\Pokemon\\.taste-skill\\inspect-locations\\mobile-fold.jpg",
+   "pages": [
+    "D:\\My-Web\\Poke\\Pokemon\\.taste-skill\\inspect-locations\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

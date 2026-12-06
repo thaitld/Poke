@@ -86,10 +86,10 @@ function App() {
         <Route path="/games/:idOrName" element={<GenerationPage />} />
         <Route path="/pokedex" element={<PokedexPage />} />
         <Route path="/pokedex/:idOrName" element={<PokedexPage />} />
+        <Route path="/locations" element={<LocationsPage />} />
+        <Route path="/locations/:idOrName" element={<LocationsPage />} />
         <Route element={<AppLayout />}>
           <Route path="/pokedexes" element={<Navigate to="/pokedex" replace />} />
-          <Route path="/locations" element={<LocationsPage />} />
-          <Route path="/locations/:idOrName" element={<LocationsPage />} />
           <Route path="/battle" element={<BattleSimulatorPage />} />
           <Route path="/battle-sim" element={<Navigate to="/battle" replace />} />
           <Route path="*" element={<NotFoundPage />} />
