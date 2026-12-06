@@ -455,21 +455,19 @@
 
 .pa-sprite-stage {
   width: 100%;
-  background-color: rgba(10, 56, 52, 0.94);
+  background-color: rgba(255, 255, 255, 0.96);
   border-radius: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1rem;
-  min-height: 140px;
-  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.25); /* taste-skill-ignore */
+  padding: 0.85rem;
+  min-height: 150px;
 }
 
 .pa-sprite-img {
-  width: 96px;
-  height: 96px;
+  width: 116px;
+  height: 116px;
   object-fit: contain;
-  animation: pa-sprite-bob 3s ease-in-out infinite;
 }
 
 .pa-summary-grid {

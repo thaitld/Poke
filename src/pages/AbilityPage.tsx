@@ -2,7 +2,13 @@ import { useEffect, useMemo, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { NAV_ITEMS } from '../config/navigation'
-import { extractId, formatName, spriteFor } from '../utils/pokemon'
+import {
+  extractId,
+  formatName,
+  homeArtworkFor,
+  officialArtworkFor,
+  spriteFor,
+} from '../utils/pokemon'
 import { ABILITY_TRANSLATIONS_VI } from '../data/abilityTranslationsVi'
 import SiteFooter from '../components/SiteFooter'
 import './AbilityPage.css'
@@ -88,13 +94,6 @@ async function translateTextToVi(text: string): Promise<string> {
     // Graceful fallback to original text if translation service is unreachable
   }
   return clean
-}
-
-const animatedSpriteFor = (id: number | null, name?: string) => {
-  if (id) {
-    return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/${id}.gif`
-  }
-  return spriteFor(id, name)
 }
 
 function AbilityPage() {
@@ -435,64 +434,77 @@ function AbilityPage() {
                 </div>
               </div>
 
-              <div className="ab-pokemon-grid">
-                {pokemonList.slice(0, 24).map((entry, index) => {
-                  const id = extractId(entry.pokemon.url)
-                  const primarySprite = animatedSpriteFor(id, entry.pokemon.name)
-                  const fallbackSprite = spriteFor(id, entry.pokemon.name)
-                  return (
-                    <article
-                      key={entry.pokemon.name}
-                      className="ab-poke-card ab-card-animate"
-                      style={s({ '--stagger': `${index * 25}ms` })}
-                    >
-                      <div className="ab-poke-top">
-                        <span className="ab-poke-id">
-                          {id ? `#${id.toString().padStart(4, '0')}` : '---'}
-                        </span>
-                        {entry.is_hidden ? (
-                          <span className="ab-hidden-pill">Kỹ năng ẩn</span>
-                        ) : (
-                          <span className="ab-slot-pill">Vị trí {entry.slot}</span>
-                        )}
-                      </div>
+              <div className="ab-console-frame">
+                <div className="ab-pokemon-grid">
+                  {pokemonList.slice(0, 24).map((entry, index) => {
+                    const id = extractId(entry.pokemon.url)
+                    const primaryArt = homeArtworkFor(id) || spriteFor(id, entry.pokemon.name)
+                    return (
+                      <article
+                        key={entry.pokemon.name}
+                        className="ab-poke-card ab-card-animate"
+                        style={s({ '--stagger': `${index * 25}ms` })}
+                      >
+                        <div className="ab-poke-top">
+                          <span className="ab-poke-id">
+                            {id ? `#${id.toString().padStart(4, '0')}` : '---'}
+                          </span>
+                          {entry.is_hidden ? (
+                            <span className="ab-hidden-pill">Kỹ năng ẩn</span>
+                          ) : (
+                            <span className="ab-slot-pill">Vị trí {entry.slot}</span>
+                          )}
+                        </div>
 
-                      <div className="ab-aperture">
-                        {primarySprite ? (
-                          <img
-                            className="ab-sprite"
-                            src={primarySprite}
-                            alt={formatName(entry.pokemon.name)}
-                            loading="lazy"
-                            onError={(event) => {
-                              const target = event.currentTarget
-                              if (fallbackSprite && target.src !== fallbackSprite) {
-                                target.src = fallbackSprite
-                              } else {
-                                target.style.visibility = 'hidden'
-                              }
-                            }}
-                          />
-                        ) : null}
-                      </div>
+                        <div className="ab-aperture">
+                          {primaryArt ? (
+                            <img
+                              className="ab-sprite"
+                              src={primaryArt}
+                              alt={formatName(entry.pokemon.name)}
+                              loading="lazy"
+                              onError={(event) => {
+                                const img = event.currentTarget
+                                if (!img.dataset.fallbackStep) {
+                                  img.dataset.fallbackStep = 'official'
+                                  const official = officialArtworkFor(id)
+                                  if (official) {
+                                    img.src = official
+                                    return
+                                  }
+                                }
+                                if (img.dataset.fallbackStep !== 'sprite') {
+                                  img.dataset.fallbackStep = 'sprite'
+                                  const fallback = spriteFor(id, entry.pokemon.name)
+                                  if (fallback) {
+                                    img.src = fallback
+                                    return
+                                  }
+                                }
+                                img.style.visibility = 'hidden'
+                              }}
+                            />
+                          ) : null}
+                        </div>
 
-                      <div>
-                        <h3 className="ab-poke-name">{formatName(entry.pokemon.name)}</h3>
-                        <p className="ab-poke-slot">
-                          Vị trí kỹ năng: {entry.slot}
-                          {entry.is_hidden ? ' · Dạng ẩn (Hidden)' : ' · Thường'}
-                        </p>
-                      </div>
-                    </article>
-                  )
-                })}
+                        <div>
+                          <h3 className="ab-poke-name">{formatName(entry.pokemon.name)}</h3>
+                          <p className="ab-poke-slot">
+                            Vị trí kỹ năng: {entry.slot}
+                            {entry.is_hidden ? ' · Dạng ẩn (Hidden)' : ' · Thường'}
+                          </p>
+                        </div>
+                      </article>
+                    )
+                  })}
 
-                {pokemonList.length === 0 ? (
-                  <div className="ab-notice">
-                    <h3>Chưa có Pokémon nào</h3>
-                    <p>Không tìm thấy loài Pokémon nào sở hữu kỹ năng này.</p>
-                  </div>
-                ) : null}
+                  {pokemonList.length === 0 ? (
+                    <div className="ab-notice">
+                      <h3>Chưa có Pokémon nào</h3>
+                      <p>Không tìm thấy loài Pokémon nào sở hữu kỹ năng này.</p>
+                    </div>
+                  ) : null}
+                </div>
               </div>
             </>
           ) : null}

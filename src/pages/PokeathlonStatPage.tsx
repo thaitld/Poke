@@ -3,7 +3,7 @@ import type { CSSProperties } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { NAV_ITEMS } from '../config/navigation'
 import { BorderBeam } from '../components/ui/BorderBeam'
-import { formatName, spriteFor } from '../utils/pokemon'
+import { formatName, homeArtworkFor, officialArtworkFor, spriteFor } from '../utils/pokemon'
 import SiteFooter from '../components/SiteFooter'
 import './PokeathlonStatPage.css'
 
@@ -175,7 +175,12 @@ function PokeathlonStatPage() {
 
   const pokemonSprite = useMemo(() => {
     const numericId = Number(activeQuery)
-    return spriteFor(Number.isInteger(numericId) ? numericId : null, activeQuery)
+    const id = Number.isInteger(numericId) && numericId > 0 ? numericId : null
+    return (
+      homeArtworkFor(id) ||
+      officialArtworkFor(id) ||
+      spriteFor(id, activeQuery)
+    )
   }, [activeQuery])
 
   const increaseList = stat?.affecting_natures?.increase ?? []

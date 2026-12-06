@@ -1,8 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { NAV_ITEMS } from '../config/navigation'
-import { extractId, formatName, spriteFor } from '../utils/pokemon'
+import {
+  extractId,
+  formatName,
+  homeArtworkFor,
+  officialArtworkFor,
+  spriteFor,
+} from '../utils/pokemon'
 import SiteFooter from '../components/SiteFooter'
 import './PokemonListPage.css'
 
@@ -52,13 +58,6 @@ const extractMeta = (data: unknown) => {
   }
 }
 
-const animatedSpriteFor = (id: number | null, name?: string) => {
-  if (id) {
-    return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/${id}.gif`
-  }
-  return spriteFor(id, name)
-}
-
 const buildPageTokens = (current: number, total: number): Array<number | 'ellipsis'> => {
   if (total <= 7) {
     return Array.from({ length: total }, (_, i) => i + 1)
@@ -79,13 +78,20 @@ const buildPageTokens = (current: number, total: number): Array<number | 'ellips
 }
 
 function PokemonListPage() {
+  const [searchParams] = useSearchParams()
+  const highlightedIdParam = Number(searchParams.get('id'))
+  const highlightedId =
+    Number.isInteger(highlightedIdParam) && highlightedIdParam > 0 ? highlightedIdParam : null
+
   const catalogRef = useRef<HTMLElement>(null)
   const [items, setItems] = useState<PokemonEntry[]>([])
   const [totalApiCount, setTotalApiCount] = useState<number | undefined>(undefined)
   const [status, setStatus] = useState<'loading' | 'success' | 'error'>('loading')
   const [errorMessage, setErrorMessage] = useState('')
   const [query, setQuery] = useState('')
-  const [currentPage, setCurrentPage] = useState(1)
+  const [currentPage, setCurrentPage] = useState(() =>
+    highlightedId ? Math.max(1, Math.ceil(highlightedId / PAGE_SIZE)) : 1
+  )
   const [refreshKey, setRefreshKey] = useState(0)
 
   useEffect(() => {
@@ -365,85 +371,97 @@ function PokemonListPage() {
             {totalPages > 1 && renderPagination(false)}
           </div>
 
-          <div className="pl-grid">
-            {status === 'loading'
-              ? Array.from({ length: 8 }).map((_, index) => (
-                <div className="pl-card pl-skeleton" key={`skeleton-${index}`}>
-                  <div className="pl-skeleton-box" />
-                  <div className="pl-skeleton-line" />
-                  <div className="pl-skeleton-line short" />
+          <div className="pl-console-frame">
+            <div className="pl-grid">
+              {status === 'loading'
+                ? Array.from({ length: 8 }).map((_, index) => (
+                  <div className="pl-card pl-skeleton" key={`skeleton-${index}`}>
+                    <div className="pl-skeleton-box" />
+                    <div className="pl-skeleton-line" />
+                    <div className="pl-skeleton-line short" />
+                  </div>
+                ))
+                : null}
+
+              {status === 'error' ? (
+                <div className="pl-notice">
+                  <h3>Không thể tải dữ liệu</h3>
+                  <p>{errorMessage || 'Vui lòng kiểm tra lại kết nối mạng hoặc thử tải lại.'}</p>
                 </div>
-              ))
-              : null}
+              ) : null}
 
-            {status === 'error' ? (
-              <div className="pl-notice">
-                <h3>Không thể tải dữ liệu</h3>
-                <p>{errorMessage || 'Vui lòng kiểm tra lại kết nối mạng hoặc thử tải lại.'}</p>
-              </div>
-            ) : null}
+              {status === 'success' && items.length === 0 ? (
+                <div className="pl-notice">
+                  <h3>Chưa có dữ liệu</h3>
+                  <p>Cổng API không trả về danh sách Pokémon nào.</p>
+                </div>
+              ) : null}
 
-            {status === 'success' && items.length === 0 ? (
-              <div className="pl-notice">
-                <h3>Chưa có dữ liệu</h3>
-                <p>Cổng API không trả về danh sách Pokémon nào.</p>
-              </div>
-            ) : null}
+              {status !== 'error' && status !== 'loading' && filtered.length === 0 && items.length > 0 ? (
+                <div className="pl-notice">
+                  <h3>Không tìm thấy Pokémon phù hợp trên trang {currentPage}</h3>
+                  <p>Hãy thử từ khóa khác, nhấn Xóa lọc hoặc chuyển sang trang khác.</p>
+                </div>
+              ) : null}
 
-            {status !== 'error' && status !== 'loading' && filtered.length === 0 && items.length > 0 ? (
-              <div className="pl-notice">
-                <h3>Không tìm thấy Pokémon phù hợp trên trang {currentPage}</h3>
-                <p>Hãy thử từ khóa khác, nhấn Xóa lọc hoặc chuyển sang trang khác.</p>
-              </div>
-            ) : null}
+              {status !== 'loading' &&
+                filtered.map((item, index) => {
+                  const id = extractId(item.url)
+                  const primaryArt = homeArtworkFor(id) || spriteFor(id, item.name)
+                  const isHighlighted = highlightedId !== null && id === highlightedId
+                  return (
+                    <article
+                      className={`pl-card pl-card-animate${isHighlighted ? ' is-active' : ''}`}
+                      key={`${currentPage}-${item.name}-${index}`}
+                      style={s({ '--stagger': `${index * 28}ms` })}
+                    >
+                      <div className="pl-card-meta">
+                        <span className="pl-card-id">
+                          {id ? `#${id.toString().padStart(4, '0')}` : '---'}
+                        </span>
+                        <span className="pl-card-index">Mục {startIndex + index + 1}</span>
+                      </div>
 
-            {status !== 'loading' &&
-              filtered.map((item, index) => {
-                const id = extractId(item.url)
-                const primarySprite = animatedSpriteFor(id, item.name)
-                const fallbackSprite = spriteFor(id, item.name)
-                return (
-                  <article
-                    className="pl-card pl-card-animate"
-                    key={`${currentPage}-${item.name}-${index}`}
-                    style={s({ '--stagger': `${index * 28}ms` })}
-                  >
-                    <div className="pl-card-meta">
-                      <span className="pl-card-id">
-                        {id ? `#${id.toString().padStart(4, '0')}` : '---'}
-                      </span>
-                      <span className="pl-card-index">Mục {startIndex + index + 1}</span>
-                    </div>
+                      <div className="pl-card-aperture">
+                        {primaryArt ? (
+                          <img
+                            className="pl-sprite"
+                            src={primaryArt}
+                            alt={item.name ? `${formatName(item.name)} artwork` : 'Pokémon'}
+                            loading="lazy"
+                            onError={(event) => {
+                              const img = event.currentTarget
+                              if (!img.dataset.fallbackStep) {
+                                img.dataset.fallbackStep = 'official'
+                                const official = officialArtworkFor(id)
+                                if (official) {
+                                  img.src = official
+                                  return
+                                }
+                              }
+                              if (img.dataset.fallbackStep !== 'sprite') {
+                                img.dataset.fallbackStep = 'sprite'
+                                const fallback = spriteFor(id, item.name)
+                                if (fallback) {
+                                  img.src = fallback
+                                  return
+                                }
+                              }
+                              img.style.visibility = 'hidden'
+                            }}
+                          />
+                        ) : (
+                          <span className="pl-sprite-fallback">Chưa có ảnh</span>
+                        )}
+                      </div>
 
-                    <div className="pl-card-aperture">
-                      <span className="pl-aperture-sweep" aria-hidden="true" />
-                      {primarySprite ? (
-                        <img
-                          className="pl-sprite"
-                          src={primarySprite}
-                          alt={item.name ? `${formatName(item.name)} sprite` : 'Pokémon'}
-                          loading="lazy"
-                          onError={(event) => {
-                            const target = event.currentTarget
-                            if (fallbackSprite && target.src !== fallbackSprite) {
-                              target.src = fallbackSprite
-                            } else {
-                              target.style.visibility = 'hidden'
-                            }
-                          }}
-                        />
-                      ) : (
-                        <span className="pl-sprite-fallback">Chưa có ảnh</span>
-                      )}
-                    </div>
-
-                    <div className="pl-card-body">
-                      <h3 className="pl-card-name">{formatName(item.name)}</h3>
-
-                    </div>
-                  </article>
-                )
-              })}
+                      <div className="pl-card-body">
+                        <h3 className="pl-card-name">{formatName(item.name)}</h3>
+                      </div>
+                    </article>
+                  )
+                })}
+            </div>
           </div>
 
           <div className="pl-load-more-bar">

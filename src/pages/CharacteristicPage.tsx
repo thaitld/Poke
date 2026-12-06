@@ -3,7 +3,7 @@ import type { CSSProperties, FormEvent } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { NAV_ITEMS } from '../config/navigation'
 import { BorderBeam } from '../components/ui/BorderBeam'
-import { formatName } from '../utils/pokemon'
+import { formatName, homeArtworkFor, officialArtworkFor } from '../utils/pokemon'
 import SiteFooter from '../components/SiteFooter'
 import './CharacteristicPage.css'
 
@@ -468,9 +468,28 @@ function CharacteristicPage() {
                     <img
                       className="ch-sprite-img"
                       src={
+                        homeArtworkFor(activePokemonId) ||
+                        officialArtworkFor(activePokemonId) ||
                         pokemonSprite ||
                         'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png'
                       }
+                      onError={(event) => {
+                        const img = event.currentTarget
+                        if (!img.dataset.fallbackStep) {
+                          img.dataset.fallbackStep = 'official'
+                          const official = officialArtworkFor(activePokemonId)
+                          if (official) {
+                            img.src = official
+                            return
+                          }
+                        }
+                        if (img.dataset.fallbackStep !== 'sprite') {
+                          img.dataset.fallbackStep = 'sprite'
+                          img.src =
+                            pokemonSprite ||
+                            'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png'
+                        }
+                      }}
                       alt={pokemon?.name ? formatName(pokemon.name) : 'Pokémon'}
                     />
                   </div>

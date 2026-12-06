@@ -411,44 +411,47 @@
   font-variant-numeric: tabular-nums;
 }
 
+.pl-console-frame {
+  background-color: rgba(10, 56, 52, 0.95);
+  backdrop-filter: blur(22px) saturate(170%); /* taste-skill-ignore */
+  -webkit-backdrop-filter: blur(22px) saturate(170%); /* taste-skill-ignore */
+  padding: clamp(1.15rem, 2vw, 1.75rem);
+  clip-path: polygon(24px 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%, 0 24px);
+  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.24), inset 0 -1px 2px rgba(0, 0, 0, 0.25); /* taste-skill-ignore */
+}
+
 .pl-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--gutter);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.9rem;
 }
 
-/* --- Liquid Glass Pokémon Card --- */
+/* --- Liquid Glass Pokémon Card (Pokedex Template) --- */
 .pl-card {
   position: relative;
-  background-color: rgba(255, 255, 255, 0.86);
-  backdrop-filter: blur(18px) saturate(180%); /* taste-skill-ignore */
-  -webkit-backdrop-filter: blur(18px) saturate(180%); /* taste-skill-ignore */
-  padding: 1.25rem;
-  clip-path: polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px);
-  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.96), inset 0 -1px 2px rgba(10, 56, 52, 0.06); /* taste-skill-ignore */
+  background-color: rgba(235, 249, 246, 0.94);
+  border: 2px solid transparent; /* taste-skill-ignore */
+  padding: 0.9rem 0.85rem 1rem;
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
-  transition: transform 240ms var(--ease-out), background-color 180ms ease;
+  gap: 0.65rem;
+  transition: transform 200ms var(--ease-out), background-color 180ms ease, border-color 180ms ease;
 }
 
-.pl-card:nth-child(4n + 2),
-.pl-card:nth-child(4n + 3) {
-  background-color: rgba(228, 245, 242, 0.85);
+.pl-card.is-active {
+  background-color: #ffffff;
+  border-color: var(--accent);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .pl-card:hover {
-    transform: translateY(-5px);
-    background-color: rgba(255, 255, 255, 0.96);
+    transform: translateY(-4px);
+    background-color: #ffffff;
   }
 
   .pl-card:hover .pl-sprite {
-    transform: scale(1.1);
-  }
-
-  .pl-card:hover .pl-aperture-sweep {
-    opacity: 0.55;
+    transform: scale(1.08);
   }
 }
 
@@ -462,67 +465,52 @@
 
 .pl-card-id {
   font-family: var(--font-display);
-  font-size: 0.95rem;
+  font-size: 0.875rem;
   font-weight: 700;
   color: var(--accent);
 }
 
 .pl-card-index {
-  font-size: 0.8125rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: var(--muted);
 }
 
 .pl-card-aperture {
   position: relative;
-  height: 132px;
-  background-color: rgba(10, 56, 52, 0.92);
-  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  height: 144px;
+  background-color: #ffffff;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0.5rem;
   overflow: hidden;
-  box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.22); /* taste-skill-ignore */
-}
-
-.pl-aperture-sweep {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background-color: var(--accent);
-  opacity: 0.2;
-  animation: pl-radar-spin 5s linear infinite;
-  pointer-events: none;
-  transition: opacity 200ms ease;
 }
 
 .pl-sprite {
-  width: 88px;
-  height: 88px;
+  width: 112px;
+  height: 112px;
   object-fit: contain;
-  image-rendering: pixelated;
-  position: relative;
-  z-index: 1;
-  animation: pl-sprite-bob 3.2s ease-in-out infinite;
   transition: transform 220ms var(--ease-out);
 }
 
 .pl-sprite-fallback {
   font-size: var(--step-small);
-  color: var(--field-1-muted);
+  color: var(--muted);
 }
 
 .pl-card-body {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 0.25rem;
 }
 
 .pl-card-name {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--ink);
   margin: 0;
@@ -806,7 +794,7 @@
   }
 
   .pl-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -847,6 +835,6 @@
   }
 
   .pl-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
